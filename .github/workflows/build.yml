@@ -85,7 +85,7 @@ jobs:
             END { print (peeled != "" ? peeled : direct) }
           ')"
           [[ "${SOURCE_COMMIT}" =~ ^[0-9a-f]{40}$ ]]
-          FIRMWARE_VERSION="${VERSION}-${BUILD_DATE}~${SOURCE_COMMIT:0:7}"
+          FIRMWARE_VERSION="${VERSION}-${BUILD_DATE}"
 
           echo "Latest stable OpenWrt version: ${VERSION}"
           echo "OpenWrt source tag: ${SOURCE_TAG} (${SOURCE_COMMIT}); package feeds: ${BRANCH}"
